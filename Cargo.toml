@@ -72,7 +72,7 @@ package = "raw-window-handle"
 version = "1.0.12"
 
 [dev-dependencies.criterion]
-version = "0.4.0"
+version = "0.8.2"
 features = ["cargo_bench_support"]
 default-features = false
 
