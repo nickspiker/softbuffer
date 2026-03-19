@@ -248,7 +248,7 @@ features = [
 ]
 
 [target.'cfg(target_vendor = "apple")'.dependencies.objc2-quartz-core]
-version = "0.2.2"
+version = "0.3.2"
 features = [
     "CALayer",
     "CATransaction",
